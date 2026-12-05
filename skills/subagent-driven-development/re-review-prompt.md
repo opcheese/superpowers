@@ -11,7 +11,7 @@ that the fix itself broke nothing.
 Subagent (general-purpose):
   description: "Re-review Task N fix round R"
   model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted
-         model silently inherits the session's most expensive one]
+         model silently inherits the session's model, often the costliest]
   prompt: |
     You are re-reviewing one task's fix round. A previous review produced
     findings; an implementer has attempted to fix them. Your job is to

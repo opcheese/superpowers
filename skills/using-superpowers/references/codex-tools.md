@@ -69,8 +69,8 @@ silently resets to that model's default, not to yours.
 
 Ask your human partner to add a machine-level backstop to
 `~/.codex/config.toml` so any spawn that slips through still routes to
-a deliberate tier instead of silently inheriting the session's most
-expensive model:
+a deliberate tier instead of silently inheriting the parent session's
+model and reasoning effort, often the costliest:
 
 ```toml
 [agents]
